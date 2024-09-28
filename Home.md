@@ -4,11 +4,11 @@ Iteration 1 - Release Notes
 All major tasks assigned for iteration 1 were completed successfully, including setting up the repository, creating foundational documentation, and drafting the essential Wiki pages. Core features and user requirements were discussed and outlined.
 
 2. Completed Tasks by Team Members
-Hisham:
 
-Created the Wiki Table of Contents page.
-Drafted the Personas page.
-Documented Team Members and their Roles.
+* Hisham:
+  1.   Created the Wiki Table of Contents page.
+  2.   Drafted the Personas page.
+  3.   Documented Team Members and their Roles.
 Despina:
 
 Wrote the Project Summary for the Readme section (one paragraph as required).
