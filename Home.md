@@ -1,10 +1,8 @@
-Overview
-Welcome to the Iteration and Release Notes page for our project. This page provides summaries of the completed features, major accomplishments, issues resolved, and notable changes for each iteration of the development process. Our goal is to ensure transparency and effective tracking of progress for each milestone.
-
 Iteration 1 - Release Notes
+
 1. Summary of Achievements
-All major tasks assigned for iteration 1 were completed successfully, including setting up the repository, creating foundational documentation, and drafting the essential Wiki pages.
-Core features and user requirements were discussed and outlined.
+All major tasks assigned for iteration 1 were completed successfully, including setting up the repository, creating foundational documentation, and drafting the essential Wiki pages. Core features and user requirements were discussed and outlined.
+
 2. Completed Tasks by Team Members
 Hisham:
 
