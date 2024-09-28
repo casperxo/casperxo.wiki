@@ -1,9 +1,9 @@
 # Iteration 1
 
-### Summary of Features Completed
+### * Summary of Features Completed]
 
-### Major Accomplishments
+### * Major Accomplishments
 
-### Bugs Resolved
+### * Bugs Resolved
 
-### Improvements for the Next Iteration
+### * Improvements for the Next Iteration
