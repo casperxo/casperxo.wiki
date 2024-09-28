@@ -2,7 +2,7 @@
 
 1. Summary of Achievements
 
-All major tasks assigned for iteration 1 were completed successfully, including setting up the repository, creating foundational documentation, and drafting the essential Wiki pages. Core features and user requirements were discussed and outlined.
+   * All major tasks assigned for iteration 1 were completed successfully, including setting up the repository, creating foundational documentation, and drafting the essential Wiki pages. Core features and user requirements were discussed and outlined.
 
 2. Completed Tasks by Team Members
 * Hisham:
