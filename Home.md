@@ -46,9 +46,9 @@ All major tasks assigned for iteration 1 were completed successfully, including 
 4. For Next Iteration ...
 
 5. Links
-Home
-Diversity Statement
-Meeting Minutes
-Personas
-Risks
-Overall Architecture and Class Diagrams
+   * [Home](https://github.com/ckdu/MedcaConnect)
+   * [Diversity Statement](https://github.com/ckdu/MedcaConnect/wiki/Diversity-Statement)
+   * [Meeting Minutes](https://github.com/ckdu/MedcaConnect/wiki/Meeting-minutes)
+   * [Personas](https://github.com/ckdu/MedcaConnect/wiki/Personas)
+   * [Risks](https://github.com/ckdu/MedcaConnect/wiki/Risks)
+   * [GitHub Issues](https://github.com/ckdu/MedcaConnect/issues)
