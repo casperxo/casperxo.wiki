@@ -40,8 +40,8 @@ All major tasks assigned for iteration 1 were completed successfully, including 
   2.   Began documenting the Velocity and Contractor Estimate.
 
 3. Main Functional Features:
-  1.   Architecture was planned and developed, with corresponding class diagrams.
-  2.   A starter guide was documented.
+  *    Architecture was planned and developed, with corresponding class diagrams.
+  *    A starter guide was documented.
 
 4. For Next Iteration ...
 
